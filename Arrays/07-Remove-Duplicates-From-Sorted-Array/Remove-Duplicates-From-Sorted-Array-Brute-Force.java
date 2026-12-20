@@ -1,20 +1,20 @@
-
 class Solution {
     public int removeDuplicates(int[] nums) {
 
-        HashSet<Integer> set = new HashSet<>();
+        ArrayList<Integer> temp = new ArrayList<>();
 
-        for (int i = 0; i < nums.length; i++) {
-            set.add(nums[i]);
+        for (int j = 0; j < nums.length; j++) {
+
+            if (temp.isEmpty() || nums[j] != temp.get(temp.size() - 1)) {
+                temp.add(nums[j]);
+            }
         }
 
-        int index = 0;
-
-        for (int num : set) {
-            nums[index] = num;
-            index++;
+        // Copy unique elements back
+        for (int i = 0; i < temp.size(); i++) {
+            nums[i] = temp.get(i);
         }
 
-        return index;
+        return temp.size();
     }
 }
