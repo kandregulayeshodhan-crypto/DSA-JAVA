@@ -104,7 +104,7 @@ Complexity Analysis
 
 Key Concept
 
-- Brute Force: Use an inbuilt sorting method to arrange the elements.
+- Brute Force: Use an sorting algorithm to arrange the elements.
 - Better Approach: Count the occurrences of 0, 1, and 2, then overwrite the array.
 - Optimal Approach: Use three pointers with the Dutch National Flag Algorithm.
 - Three Pointers: "low", "mid", and "high" divide the array into three sections.
