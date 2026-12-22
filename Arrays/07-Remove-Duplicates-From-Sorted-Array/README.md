@@ -77,10 +77,5 @@ Complexity Analysis
 - Time Complexity: "O(n)" because the "j" pointer traverses the array once.
 - Space Complexity: "O(1)" because we modify the original array without using any additional data structure.
 
-Final Comparison
-
-Approach| Time Complexity| Space Complexity
-Brute Force (ArrayList)| O(n)| O(n)
-Optimal (Two Pointers)| O(n)| O(1)
 
 Key Takeaway: Since the array is already sorted, duplicate elements appear next to each other. We can use two pointers to identify unique elements and modify the original array in-place without using extra space.
