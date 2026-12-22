@@ -111,8 +111,8 @@ Key Concept
 
 Remember:
 
-- Brute Force uses sorting.
+- Brute Force uses sorting algorithm.
 - Better Approach uses frequency counting.
 - Optimal Approach uses three pointers to sort the array in a single pass.
 
-The main goal is to improve from "O(n log n)" sorting to "O(n)" time with "O(1)" auxiliary space.
+The main goal is to improve from O(n²) time using Selection Sort to O(n) time with O(1) auxiliary space using the Dutch National Flag Algorithm.
