@@ -59,7 +59,7 @@ Complexity Analysis
 
 ---
 
-Approach 2: Better – Two Pointers (Swapping)
+Approach 2: Optimal – Two Pointers (Swapping)
 
 Intuition
 
