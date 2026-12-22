@@ -37,18 +37,27 @@ Constraints
 
 ---
 
-Approach 1: Brute Force — Inbuilt Sorting
+Approach 1: Brute Force — Selection Sort
 
 Logic
 
-1. Use the built-in sorting method to sort the array.
-2. The sorting method arranges all elements in ascending order.
-3. All 0s come first, followed by 1s and then 2s.
+Traverse the array using an outer loop from index 0 to n-2.
+
+Assume the current index i contains the minimum element by setting minIndex = i.
+
+Use an inner loop from i+1 to n-1 to find the smallest element in the remaining unsorted portion.
+
+If a smaller element is found, update minIndex.
+
+Swap arr[i] with arr[minIndex].
+Repeat until the entire array is sorted.
+All 0s come first, followed by 1s and then 2s.
 
 Complexity Analysis
 
-- Time Complexity: "O(n log n)" — sorting takes approximately O(n log n) time.
-- Auxiliary Space: Depends on the sorting implementation.
+Time Complexity: O(n²) — nested loops traverse the remaining unsorted elements.
+
+Auxiliary Space: O(1) — sorting is performed in-place using a temporary variable.
 
 ---
 
