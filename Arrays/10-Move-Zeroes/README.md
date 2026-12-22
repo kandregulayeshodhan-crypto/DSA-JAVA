@@ -96,7 +96,7 @@ Complexity Analysis
 Key Takeaway
 
 - Brute Force: Use a temporary array to collect non-zero elements and fill the remaining positions with zeros.
-- Better: Use two pointers and swapping to rearrange elements in-place.
+- Optimal: Use two pointers and swapping to rearrange elements in-place.
 - The two-pointer approach reduces extra space from O(n) to O(1).
 
 Pattern: Arrays + Two Pointers + In-place Swapping
