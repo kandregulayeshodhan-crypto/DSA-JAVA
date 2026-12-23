@@ -100,7 +100,7 @@ The array should contain every number from "0" to "n".
 We know the formula for the sum of the first "n" natural numbers:
 
 [
-ExpectedSum = \frac{n(n+1)}{2}
+ExpectedSum = n*(n+1)/2
 ]
 
 The actual array sum is the sum of all elements present in the array.
