@@ -43,7 +43,7 @@ Intuition
 
 We need to traverse the matrix in spiral order without visiting any element twice.
 
-Instead of using a visited array, we maintain four boundaries:
+We maintain four boundaries:
 
 - "top" – First unvisited row.
 - "bottom" – Last unvisited row.
