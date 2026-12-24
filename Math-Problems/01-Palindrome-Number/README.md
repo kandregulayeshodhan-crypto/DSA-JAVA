@@ -52,7 +52,39 @@ Constraints
 
 - "-2^31 <= x <= 2^31 - 1"
 
-Approach
+Approach 1: Brute Force – String Reversal
+
+Intuition
+
+Convert the integer into a String, reverse it, and compare the reversed String with the original String.
+
+Steps
+
+1.If x < 0, return false.
+
+2.Convert the integer into a String.
+
+3.Initialize an empty String to store the reversed value.
+
+4.Traverse the original String from right to left.
+
+5.Append each character to the reversed String.
+
+6.Compare the original and reversed Strings.
+
+7.If both are equal, return true; otherwise, return false.
+
+Complexity Analysis
+
+Time Complexity: O(n²) – repeated String concatenation inside the loop creates new String objects.
+
+Space Complexity: O(n) – additional space is used to store the reversed String.
+Here, n represents the number of digits in the integer.
+
+
+Approach 2 - Optimal - Mathematical Number Reversal
+
+Intution 
 
 Use Mathematical Number Reversal to reverse the given number and compare it with the original number.
 
