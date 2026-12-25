@@ -67,7 +67,7 @@ Logic
 2. Check whether the first element is a peak. If yes, return index "0".
 3. Check whether the last element is a peak. If yes, return index "n - 1".
 4. Initialize "low = 1" and "high = n - 2".
-5. Calculate "mid = (low + high) / 2".
+5. Calculate "mid = low + (high-low) / 2".
 6. If the middle element is greater than both neighbors, return "mid".
 7. If the middle element is greater than its previous element, the sequence is rising. Move right by setting "low = mid + 1".
 8. Otherwise, move left by setting "high = mid - 1".
