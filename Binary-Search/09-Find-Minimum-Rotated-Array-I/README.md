@@ -63,9 +63,9 @@ Initialize low = 0 and high = nums.length - 1.
 
 Initialize ans = Integer.MAX_VALUE.
 
-While low <= high, calculate mid = low + (high-low) / 2.
-
 If nums[low] < nums[high], update ans = Math.min(ans, nums[low]) and stop the loop.
+
+While low <= high, calculate mid = low + (high-low) / 2.
 
 If nums[low] <= nums[mid], the left half is sorted. Update ans = Math.min(ans, nums[low]) and search the right half by setting low = mid + 1.
 
