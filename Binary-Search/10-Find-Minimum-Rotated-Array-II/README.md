@@ -89,3 +89,24 @@ Complexity Analysis
 - Worst-case Time Complexity: O(n), due to duplicates.
 - Auxiliary Space: O(1)
 
+
+Key Concept
+
+Pattern: Binary Search on Rotated Sorted Array with Duplicates
+
+1. Sorted Search Space: If nums[low] < nums[high], the current range is sorted. The minimum is nums[low], so we can stop.
+
+2. Duplicate Handling: If nums[low] == nums[mid] == nums[high], we cannot    identify which half contains the minimum. Shrink the search space using low++ and high--.
+
+3. Left Half Sorted: If nums[low] <= nums[mid], the left half is sorted. Store nums[low] as a possible minimum and search the right half.
+
+4. Right Half Contains the Minimum: Otherwise, store nums[mid] as a possible minimum and search the left half.
+
+Important Takeaway
+
+Without duplicates, binary search generally takes O(log n).
+
+With duplicates, worst-case time complexity can become O(n).
+
+Always handle the case where nums[low] == nums[mid] == nums[high] because duplicates make it difficult to identify the sorted half.
+
