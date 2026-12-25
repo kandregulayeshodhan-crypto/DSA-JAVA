@@ -1,0 +1,60 @@
+class Solution {
+    public int[] searchRange(int[] nums, int target) {
+
+        int first = lowerBound(nums, target);
+        int last = upperBound(nums, target) - 1;
+
+        // Check whether target exists
+        if (first == nums.length || nums[first] != target) {
+            return new int[]{-1, -1};
+        }
+
+        return new int[]{first, last};
+    }
+
+    // First position where nums[mid] >= target
+    public int lowerBound(int[] nums, int target) {
+
+        int low = 0;
+        int high = nums.length - 1;
+        int ans = nums.length;
+
+        while (low <= high) {
+
+            int mid = low + (high - low) / 2;
+
+            if (nums[mid] >= target) {
+                ans = mid;
+                high = mid - 1;
+            } 
+            else {
+                low = mid + 1;
+            }
+        }
+
+        return ans;
+    }
+
+    // First position where nums[mid] > target
+    public int upperBound(int[] nums, int target) {
+
+        int low = 0;
+        int high = nums.length - 1;
+        int ans = nums.length;
+
+        while (low <= high) {
+
+            int mid = low + (high - low) / 2;
+
+            if (nums[mid] > target) {
+                ans = mid;
+                high = mid - 1;
+            } 
+            else {
+                low = mid + 1;
+            }
+        }
+
+        return ans;
+    }
+}
