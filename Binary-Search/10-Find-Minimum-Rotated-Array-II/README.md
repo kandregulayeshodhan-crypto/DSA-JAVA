@@ -89,6 +89,3 @@ Complexity Analysis
 - Worst-case Time Complexity: O(n), due to duplicates.
 - Auxiliary Space: O(1)
 
-Key Concept
-
-When duplicates exist, comparing the middle and rightmost elements may not identify the correct half. If they are equal, safely reduce "high" by one.
