@@ -12,17 +12,11 @@ A mountain array first increases and then decreases. The peak is the element gre
 
 Example
 
-Input:
+Input: "arr = [0, 2, 5, 3, 1]"
 
-arr = [0, 2, 5, 3, 1]
+Output: "2"
 
-Output:
-
-2
-
-Explanation:
-
-The peak element is "5", and its index is "2".
+Explanation: The peak element is "5", and its index is "2".
 
 Constraints
 
@@ -44,22 +38,6 @@ Steps
 2. Check whether the current element is greater than both its neighbours.
 3. If the condition is true, return the current index.
 4. If no peak is found, return "-1".
-
-Code
-
-class Solution {
-    public int peakIndexInMountainArray(int[] arr) {
-        int n = arr.length;
-
-        for (int i = 1; i < n - 1; i++) {
-            if (arr[i] > arr[i - 1] && arr[i] > arr[i + 1]) {
-                return i;
-            }
-        }
-
-        return -1;
-    }
-}
 
 Complexity Analysis
 
@@ -85,34 +63,6 @@ Steps
 4. If "arr[mid] < arr[mid+1]", we are on the increasing slope. Move right using "low = mid + 1".
 5. Otherwise, we are on the decreasing slope. Move left using "high = mid - 1".
 6. Continue until the peak is found.
-
-Code
-
-class Solution {
-    public int peakIndexInMountainArray(int[] arr) {
-        int n = arr.length;
-
-        int low = 1;
-        int high = n - 2;
-
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
-
-            if (arr[mid] > arr[mid - 1] &&
-                arr[mid] > arr[mid + 1]) {
-                return mid;
-            }
-            else if (arr[mid] < arr[mid + 1]) {
-                low = mid + 1;
-            }
-            else {
-                high = mid - 1;
-            }
-        }
-
-        return -1;
-    }
-}
 
 Complexity Analysis
 
