@@ -57,7 +57,7 @@ While low <= high, check whether the current search range is already sorted.
 
 If nums[low] < nums[high], update ans = Math.min(ans, nums[low]) and stop the loop.
 
-Calculate mid = (low + high) / 2.
+Calculate mid = low + (high-low) / 2.
 
 If nums[low] == nums[mid] && nums[mid] == nums[high]:
 
